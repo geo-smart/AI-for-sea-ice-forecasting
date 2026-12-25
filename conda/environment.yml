@@ -9,6 +9,7 @@ dependencies:
   - python=3.10
   - sphinxcontrib-bibtex
   - jupyter-book=0.13
+  - lxml_html_clean
   - jupytext
   - plotly
   - pandas
