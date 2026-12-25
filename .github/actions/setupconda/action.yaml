@@ -6,7 +6,7 @@ runs:
   steps:
     - name: Cache Conda Packages
       id: cache-packages
-      uses: actions/cache@v3
+      uses: actions/cache@v4
       env:
         # Increase this value to reset cache if conda/conda-lock.yml has not changed
         CACHE_NUMBER: 0
@@ -16,18 +16,16 @@ runs:
           ${{ runner.os }}-conda-packages-${{ env.CACHE_NUMBER }}-${{ hashFiles('conda/conda-lock.yml') }}
 
     - name: Setup Mambaforge
-      uses: conda-incubator/setup-miniconda@v2
+      uses: conda-incubator/setup-miniconda@v3
       with:
         miniforge-version: latest
-        miniforge-variant: Mambaforge
-        use-mamba: true
         auto-update-conda: false
         activate-environment: geosmart
         use-only-tar-bz2: true # IMPORTANT: This needs to be set for conda package cache to work properly!
 
     - name: Cache Entire Conda Environment
       id: cache-env
-      uses: actions/cache@v3
+      uses: actions/cache@v4
       env:
         CACHE_NUMBER: 0
       with:
