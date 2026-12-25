@@ -6,6 +6,7 @@ on:
       - 'book/**'
       - '.github/workflows/deploy.yaml'
       - '.github/actions/**'
+      - 'conda/environment.yml'
 
     branches:
       - main
