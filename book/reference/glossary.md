@@ -58,8 +58,3 @@
   meant for technical documentation and publishing. It is used by Jupyter Book.
 
 ```
-
-## Topical (Use Case Specific)
-```{glossary}
-< TODO: Fill Out >
-```

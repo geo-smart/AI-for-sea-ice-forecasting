@@ -9,27 +9,14 @@ parts:
       url: https://geo-smart.github.io/index.html
     - title: Project Pythia Foundations
       url: https://foundations.projectpythia.org/landing-page.html
-    - title: About Use Case Library
-      file: chapters/about
 
-- caption: Chapter One
+- caption: Sea Ice Forecasting
   chapters:
     - file: chapters/chapter1
-
-- caption: Chapter Two
-  chapters:
     - file: chapters/chapter2
-
-- caption: Chapter Three
-  chapters:
     - file: chapters/chapter3
-
-- caption: Chapter Four
-  chapters:
     - file: chapters/chapter4
-
 
 - caption: Reference
   chapters:
     - file: reference/glossary
-    - file: reference/bibliography
